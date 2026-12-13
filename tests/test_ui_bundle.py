@@ -632,7 +632,8 @@ class TestVendoredThree:
 
     def test_vendor_licenses_are_shipped(self):
         licenses = (PACKAGE / "ui" / "vendor" / "three.LICENSES.txt").read_text(encoding="utf-8")
-        assert "== three@0.187.0 (MIT)" in licenses
+        three = json.loads((ROOT / "scripts" / "vendor" / "package.json").read_text("utf-8"))["dependencies"]["three"]
+        assert f"== three@{three} (MIT)" in licenses
 
     @needs_node
     def test_every_three_name_the_code_uses_is_bundled(self, tmp_path):

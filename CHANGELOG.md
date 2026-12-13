@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.1.0] - Unreleased
+## [1.1.0] - 2026-11-16
 
 Python 3.13 release: anywidget-vector needs Python 3.13 or later and is marked stable, `demo_vector()` shows grafeo's Silicon Valley demo dataset, and the Grafeo backend moves to grafeo 0.6.3 in Python and in the browser. Every extra needs the latest release of its packages, and the `demo` extra now installs `grafeo-datasets` and numpy. On Python 3.12, or to keep grafeo 0.6.2 or an older backend client, stay on anywidget-vector 1.0.0.
 
