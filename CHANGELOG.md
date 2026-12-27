@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.2] - 2026-12-27
+
+Maintenance release: updates the dependencies this package ships. The last full release is [1.1.0](https://github.com/GrafeoDB/anywidget-vector/releases/tag/v1.1.0).
+
+### Dependencies
+
+- **three 0.188.0**: updated from 0.187.0.
+
 ## [1.1.1] - 2026-12-15
 
 Security patch release: fixes security problems in the dependencies this package ships. The last full release is [1.1.0](https://github.com/GrafeoDB/anywidget-vector/releases/tag/v1.1.0).
