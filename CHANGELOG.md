@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.3] - 2027-01-02
+
+Engine release: the Grafeo backend moves to grafeo 0.6.5 in Python and in the browser, which fixes many queries that returned wrong rows. Some queries that ran on 0.6.3 now fail or return other rows; to keep the older browser engine, stay on anywidget-vector 1.1.2.
+
+### Dependencies
+
+- **grafeo 0.6.5** (requires `>=0.6.5,<0.7`): the `grafeo` extra needs grafeo 0.6.5, and the `wasm` mode loads `@grafeo-db/wasm` 0.6.5. In GQL, a repeated pattern without an upper limit (`-[:KNOWS]->+`) needs `TRAIL`, `ACYCLIC`, `SIMPLE` or `ANY SHORTEST`, and a misspelled name in a subquery is an error; [its changelog](https://github.com/GrafeoDB/grafeo/blob/main/CHANGELOG.md) lists the rest.
+- **grafeo-datasets 0.6.5** (requires `>=0.6.5`): the `demo` extra needs it, and the `wasm` demo loads `@grafeo-db/datasets` 0.6.5 from jsDelivr.
+
 ## [1.1.2] - 2026-12-27
 
 Maintenance release: updates the dependencies this package ships. The last full release is [1.1.0](https://github.com/GrafeoDB/anywidget-vector/releases/tag/v1.1.0).

@@ -2544,9 +2544,9 @@ function toPoints4(response) {
 }
 
 // ../backends/grafeo/embed.ts
-var GRAFEO_WASM_VERSION = "0.6.3";
+var GRAFEO_WASM_VERSION = "0.6.5";
 var GRAFEO_WASM_CDN = `https://cdn.jsdelivr.net/npm/@grafeo-db/wasm@${GRAFEO_WASM_VERSION}`;
-var GRAFEO_DATASETS_VERSION = "0.6.3";
+var GRAFEO_DATASETS_VERSION = "0.6.5";
 var GRAFEO_DATASETS_CDN = `https://cdn.jsdelivr.net/npm/@grafeo-db/datasets@${GRAFEO_DATASETS_VERSION}`;
 var wasmDb = null;
 var connecting = null;
