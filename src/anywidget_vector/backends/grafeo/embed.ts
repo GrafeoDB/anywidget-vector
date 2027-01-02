@@ -7,11 +7,11 @@ import type { BackendConfig, PointData } from "../../ui/types.ts";
 
 // The only place the browser engine version is set. Keep it exact and in
 // lockstep with the `grafeo` Python extra in pyproject.toml.
-export const GRAFEO_WASM_VERSION = "0.6.3";
+export const GRAFEO_WASM_VERSION = "0.6.5";
 export const GRAFEO_WASM_CDN = `https://cdn.jsdelivr.net/npm/@grafeo-db/wasm@${GRAFEO_WASM_VERSION}`;
 
 // The Silicon Valley dataset demo_vector() loads, pinned the same way and in lockstep with the `demo` extra
-export const GRAFEO_DATASETS_VERSION = "0.6.3";
+export const GRAFEO_DATASETS_VERSION = "0.6.5";
 export const GRAFEO_DATASETS_CDN = `https://cdn.jsdelivr.net/npm/@grafeo-db/datasets@${GRAFEO_DATASETS_VERSION}`;
 
 interface WasmDatabase {

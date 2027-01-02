@@ -29,7 +29,7 @@ uv add "anywidget-vector[grafeo]"   # with the embedded Grafeo backend (grafeo 0
 uv add "anywidget-vector[demo]"     # with the Silicon Valley demo dataset
 ```
 
-Requires Python 3.13 or later. The `grafeo` extra installs grafeo 0.6 (`grafeo>=0.6.3,<0.7`); the browser-side WASM mode loads the matching `@grafeo-db/wasm` from a CDN.
+Requires Python 3.13 or later. The `grafeo` extra installs grafeo 0.6 (`grafeo>=0.6.5,<0.7`); the browser-side WASM mode loads the matching `@grafeo-db/wasm` from a CDN.
 
 ## Quick Start
 
@@ -66,7 +66,7 @@ MATCH (m {key: 'middle-out'}), (n)
 RETURN n, cosine_distance(n.embedding, m.embedding) AS distance ORDER BY distance LIMIT 12
 ```
 
-Run sends it to Grafeo WASM in the browser, which loads `@grafeo-db/wasm` and `@grafeo-db/datasets` 0.6.3 from the
+Run sends it to Grafeo WASM in the browser, which loads `@grafeo-db/wasm` and `@grafeo-db/datasets` 0.6.5 from the
 jsDelivr CDN on the first Run (6.8 MB before compression, 0.4 MB of it the dataset, whose 285 statements then load
 in about 0.1 s). The results keep their places and colours. Middle-out compression comes first, at distance 0, then Pied Piper platform (0.66) and Son of Anton (0.75).
 
@@ -412,7 +412,7 @@ credentials in the kernel).
 |------|-------------------|-------|
 | `embedded` (default) | In Python, on a `grafeo.GrafeoDB` | `uv add "anywidget-vector[grafeo]"` and `set_backend("grafeo", client=db)` |
 | `server` | Over HTTP, `POST /query` on [grafeo-server](https://github.com/GrafeoDB/grafeo-server) | `grafeo_server_url="http://localhost:7474"`; start the server with `--cors-origins` so the notebook's origin may call it. Needs grafeo-server 0.6.0 or later (the Grafeo 0.6 engine, which sends decimals as `{"$decimal": "..."}`; the widget turns them into numbers) |
-| `wasm` | In the browser, in-memory | Nothing to install: `@grafeo-db/wasm` 0.6.3 loads from the jsDelivr CDN on the first query (with `demo_vector()`, `@grafeo-db/datasets` 0.6.3 too; nothing else loads from a CDN) |
+| `wasm` | In the browser, in-memory | Nothing to install: `@grafeo-db/wasm` 0.6.5 loads from the jsDelivr CDN on the first query (with `demo_vector()`, `@grafeo-db/datasets` 0.6.5 too; nothing else loads from a CDN) |
 
 ```python
 import grafeo
